@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Turno Extremo — Plataforma 2D</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="wrap">
+  <canvas id="gameCanvas" width="960" height="540"></canvas>
+  <div id="hud">
+    <div id="info">
+      <div>Fatiga: <span id="fatiga">0</span>%</div>
+      <div>Tiempo: <span id="time">240</span>s</div>
+      <div>Tareas: <span id="tasksLeft">0</span></div>
+      <div>Pausas (5min): <button id="btnPause">Usar pausa</button></div>
+    </div>
+    <div id="controls">
+      <button id="btnLeft">◀</button>
+      <button id="btnJump">▲</button>
+      <button id="btnRight">▶</button>
+    </div>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
